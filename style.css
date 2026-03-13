@@ -1,0 +1,111 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+table {
+    width: 90%;
+    height: 100vh;
+    margin: auto;
+}
+
+td {
+    width: 5%;
+    height: 8vh;
+    border: solid;
+}
+
+.borderNaometal
+{
+    background-color: rgb(9, 240, 98);
+    border-radius: 10px;
+    text-align: center;
+
+}
+
+.borderGasesnobres
+{
+    background-color: rgb(9, 179, 247);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.metaisalcalinos
+{
+    background-color: rgb(255, 195, 83);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.metaisalcalinoterrosos
+{
+    background-color: yellow;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.semimetais
+{
+    background-color: rgb(0, 163, 163);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.Halogenios
+{
+    background-color: rgb(137, 237, 255);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.outrosmetais
+{
+    background-color: rgb(110, 2, 52);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.metaisdetransição
+{
+    background-color: rgb(248, 91, 91);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.naometal
+{
+    background-color: rgb(9, 240, 98);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.gasesnobres
+{
+    background-color: rgb(9, 179, 247);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.semborda
+{
+    border: none;
+}
+
+.Lantanideos
+{
+    background-color: rgb(127, 253, 205);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.Actinidios
+{
+    background-color: rgb(173, 102, 240);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.numero
+{
+    text-align: left;
+}
